@@ -24,13 +24,6 @@ public class HolaMundo {
        
         a1 .imprimir();
         
-        Estudiante a2= new Estudiante();
-        a2.nombre="Vanessa";
-        a2.apellido="Loor";
-        a2.cedula=22222222;
-        
-        a2.imprimir();
-        a2.imprimirCedula();
         
         Maestro m1=new Maestro();
     }
